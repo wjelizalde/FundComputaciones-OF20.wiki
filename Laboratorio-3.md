@@ -48,7 +48,7 @@ también división exacta).
 • Ya hemos llegado al uno así que ya no se puede dividir más.
 Apuntamos los resultados del primero al último y nos da que al
 convertir de decimal a binario el número 79 nos sale 1111001.
-##Operaciones con números binarios
+## Operaciones con números binarios
 ### A. Suma
 Operamos como en el sistema decimal: comenzamos a sumar desde la
 derecha, en nuestro ejemplo, 1 + 1 = 10, entonces escribimos 0 en la fila
