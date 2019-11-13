@@ -1,4 +1,4 @@
-## Trabajo autónomo
+# Trabajo autónomo
 ## Ejemplos de algoritmos
 ## Nombre: Willian José Elizalde 
 ## Paralelo: A
