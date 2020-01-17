@@ -1,85 +1,291 @@
-** Desarrollar la miniespecificación y prueba de escritorio de los siguientes ejercicios utilice la estructuras Hacer-Hasta:
+Ciclo Repetitivo "Hacer_Hasta" Inicio
 
-Diseñe una miniespecificación que dé como salida todos los números pares del 2 al 100. Presentar cada número.
-INICIO
-    //Declaración de Variables//
-    lim,c, i(0-n)
-    //Entrada de Datos//
-   <<”Ingrese el numero hasta el que se desea que se muestren los números pares”
-   >>lim
-   //Proceso de Datos//
-    Hacer
-      c<-c + 2
-      << c
-    Hasta (c <= lim)
-FIN
+Par, limite,num,i(0-n)
 
-Diseñe una miniespecificación que dé como salida número en orden invertido del 25 al 0. Presentar cada número
-INICIO
-     //Declaración de Variables//
-      c,i(0-n)
-    //Inicializacion de variables//
-      c<-25
-   //Proceso de Datos//
-     Hacer
-        << lc
-        c=c-1
-     Hasta (c>=0)
-FIN
+Limite<-100
 
-Diseñe una miniespecificación para Encontrar el número mayor de N números que ingrese el usuario.
-Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cada una y el monto global. Realice un algoritmo para determinar los totales.
-INICIO
-    //Declaracion de Variables//
-     val,sumaven1,ven1,sumaven2,ven2,vent,d(0-n)
-     c,ven,i(0-n)
-   //Inicializacion de Variables//
-     val<-0, sumaven1<-0, ven1<-0,sumaven2<-0,ven2<-0,vent<-0,c<-0,ven<-0
-   //Entrada de Datos//
-     <<Ingrese el número de ventas
-     >>ven
-    //Proceso de datos//
-     Hacer
-       <<Ingrese el valor de la venta
-       >>val
-       c=c+1
-    Hasta(c<=ven)
-    Si(val>=10000 )entonces
-    sumaven1<-sumaven1 + val
-    ven1<- ven +1
-    SiNo
-    Si(val>1000 AND val<2000)entonces
-    sumaven2<-sumaven2 + val
-    ven2<- ven2 + 1
-    Fin_Si
-    vent<- ven1 + ven2
-   //Salida de datos//
-     << “Las ventas mayores a 10000 son: “ +, ven1+ “dólares”
-     << “Las ventas mayores a 10000 pero menores a 20000 son:” +,ven2 +, “dólares”
-     << “El monto global de las ventas es de:” +, vent +, “dólares”
-FIN
+num<-0
 
-Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y reprobados.
-INICIO
-    //Declaracion de Variables//
-     notas,aprob,reprob,d(0-n)
-     c,i(o-n)
-    //Inicializacion de Variables//
-     notas<-0,aprob<-0,reprob<-0,c<-0
-    //Entrada de Datos//
-     <<”Ingrese el numero de estudiantes”
-     >>est
-   //Proceso de Datos//
-     Hacer
-      <<Ingrese el valor de la notas
-      >>notas
-      c=c+1
-         Si(notas>=28)entonces
-            aprob<-aprob+1
-         Sino 
-            reprob<- reprob +1
-         Fin_Si
-    Hasta(c<est)
-  //Salida de Datos//
-     << “Hay “ +, aprob +, “estudiantes aprobados”
-     << “Hay “ +, reprob +, “estudiantes reprobados”
+<<” Ingrese el número”
+
+numero
+
+Hacer Si (numero%2==0) entonces
+
+Par< - numero
+
+Fin si
+
+Numero<-numero+2
+
+Hasta(numero>=limite)
+
+<<numero
+
+Fin
+
+numero numero salida
+
+2...........0+2..............2
+
+2+2 4
+
+4+2 6
+
+6+2 8
+
+8+2 10
+
+10+2 12
+
+12+2 14
+
+14+2 16
+
+16+2 18
+
+18+2 20
+
+20+2 22 2• Diseñe una miniespecificación que dé como salida número en orden invertido del 25 al 0. Presentar cada número
+
+Inicio
+
+limite, num, i(0-n)
+
+Limite<-100
+
+num<-0
+
+<<” Ingrese el número”
+
+num
+
+Hacer
+
+Num<-num-1
+
+Hasta(num>=limite)
+
+<<num
+
+Fin
+
+num limite salida
+
+24
+
+23
+
+22
+
+21
+
+20
+
+19
+
+18
+
+17
+
+16
+
+15
+
+14
+
+13
+
+12
+
+11
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+10 
+3• Diseñe una miniespecificación para Encontrar el número mayor de N números que ingrese el usuario.
+
+Inicio
+
+Contador=0
+
+num=0
+
+mayor =0
+
+total=0
+
+<<” Digite total de números”
+
+total
+
+Hacer
+
+<<” Digite un número”
+
+num
+
+Si (num>máximo) entonces
+
+máximo= num Fin si
+
+Contador =contador+1
+
+Hasta (contador<total)
+
+<<” el número mayor es:”, máximo
+
+fin
+
+3 El número mayor es:8 • Diseñe una miniespecificación para resolver lo siguiente: Un vendedor ha realizado N ventas y desea saber cuántas fueron por 10,000 o menos, cuántas fueron por más de 10,000 pero por menos de 20,000, y cuánto fue el monto de las ventas de cadauna y el monto global. Realice un algoritmo para determinar los totales.
+
+Inicio
+
+Menores10mil, menores20mil, suma10mil, suma20mil, total, i(0-n)
+
+Menores10mil =0
+
+menores20mil =0
+
+suma10mil =0
+
+suma20mil =0 total=0
+
+monto=0
+
+n=0 <<” ingrese el número de ventas”
+
+n
+
+Hacer
+
+<<” Ingresar monto”
+
+monto
+
+Si(monto<=10000) entonces
+
+Menores10mil=menores10mil+1
+
+Suma10mil=suma10mil+monto
+
+Fin_si
+
+Si(monto>10000) &(monto<20000) entonces
+
+Menores20mil=menores20mil+1
+
+Suma20mil=suma20mil+monto
+
+Fin_si
+
+Total=total monto
+
+Hasta(ventas=n)
+
+<<” cantidad venta
+
+s menores 10000:”, menores10mil
+
+<<” monto ventas menores o igual 10000:”, sum10mil
+
+<<” monto total ventas entre 10000 y 20000:”, menores20mil
+
+<<” monto total de ventas:”, total
+
+Fin
+
+• Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y
+
+reprobado
+
+Inicio
+
+Notas, aprobado, reprobado, alumnos, i(0-n)
+
+Notas, =0
+
+Aprobado=0
+
+reprobado, =0
+
+alumnos, =0
+
+<<ingresar el número de alumnos”
+
+alumnos
+
+Hacer
+
+<<” ingresar nota”
+
+nota
+
+Si (nota >=7) entonces
+
+Aprobado=Aprobado+1
+
+Si no
+
+Reprobado=reprobado+1
+
+Fin si
+
+Alumnos=alumnos+1
+
+Hasta (notas =alumnos)
+
+<<” aprobados:”, aprobado
+
+<<” reprobado:”, reprobado
+
+Fin
+
+alumnos nota aprobado reprobado salida
+
+5 6 1
+
+4 2
+
+8 1
+
+7 2
+
+5 3 Aprobados: 2 Reprobados: 3
+
+ Pages 16
+Find a Page…
+Home
+Laboratorio 1 (1)
+Laboratorio 1 (2)
+Laboratorio 1 (3)
+Laboratorio 13
+Laboratorio 14
+Laboratorio 15
+Laboratorio 16
+Laboratorio 1: Ejemplos de algoritmos
+Laboratorio 3: Sistemas de numeración
+Laboratorio 4: Datos e Información de variables
+Laboratorio 5: Primitivas Algorítmicas
+Laboratorio 6: Primitivas Algorítmicas
+Laboratorio 7: PSInt
+Laboratorio 8: Estructuras Lógicas Condicionales
+Clone this wiki locally
+https://github.com/easalazar14/FundComputaciones-OF20.wiki.git
+© 2020 GitHub, Inc.
